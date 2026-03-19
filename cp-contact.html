@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Work With Us — Criterion Partners</title>
+<meta name="description" content="Start a conversation with Criterion Partners. 30 minutes. No pitch. No pressure.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="cp-styles.css">
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="cp-home.html">Criterion Partners<span>Advisory</span></a>
+  <ul class="nav-links">
+    <li><a href="cp-home.html" data-p="cp-home.html">Home</a></li>
+    <li><a href="cp-services.html" data-p="cp-services.html">What We Do</a></li>
+    <li><a href="cp-about.html" data-p="cp-about.html">Who We Are</a></li>
+    <li><a href="cp-work.html" data-p="cp-work.html">Our Work</a></li>
+    <li><a href="cp-contact.html" class="nav-cta" data-p="cp-contact.html">Work With Us</a></li>
+  </ul>
+</nav>
+
+<div class="contact-split">
+
+  <!-- LEFT -->
+  <div class="contact-l">
+    <div>
+      <div class="label label-dark" style="margin-bottom:28px;">Work With Us</div>
+      <div class="contact-title">Let's find out<br>if we are the<br>right <em>fit.</em></div>
+      <p class="contact-sub">The first conversation is 30 minutes. No pitch. No pressure. We ask about what you are dealing with and tell you honestly whether Criterion Partners is the right answer for it.</p>
+    </div>
+    <div class="contact-details">
+      <div>
+        <div class="cd-label">Email</div>
+        <div class="cd-val"><a href="mailto:hello@criterion-partners.com" style="color:inherit;">hello@criterion-partners.com</a></div>
+      </div>
+      <div>
+        <div class="cd-label">Location</div>
+        <div class="cd-val">Ohio, United States</div>
+        <div class="cd-note">We work with clients remotely across the U.S.</div>
+      </div>
+      <div>
+        <div class="cd-label">LinkedIn</div>
+        <div class="cd-val"><a href="#" target="_blank" style="color:inherit;">Criterion Partners</a></div>
+      </div>
+      <div class="contact-divider"></div>
+      <div>
+        <div class="cd-label">Typical Response Time</div>
+        <div class="cd-val" style="font-size:14px;">Within one business day.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="contact-r">
+    <div class="form-heading">Tell us about your situation.</div>
+    <p class="form-sub">The more specific you can be, the better we can prepare for our first conversation. Nothing here is binding — it is just a starting point.</p>
+
+    <form id="contact-form" onsubmit="handleSubmit(event)" novalidate>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" for="fname">First Name</label>
+          <input class="form-input" type="text" id="fname" placeholder="Jane" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="lname">Last Name</label>
+          <input class="form-input" type="text" id="lname" placeholder="Smith" required>
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="org">Title &amp; Organization</label>
+        <input class="form-input" type="text" id="org" placeholder="VP of Technology, Acme Corp" required>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="email">Work Email</label>
+        <input class="form-input" type="email" id="email" placeholder="jane@acmecorp.com" required>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="challenge">What are you dealing with?</label>
+        <select class="form-select" id="challenge" required>
+          <option value="" disabled selected>Select the closest description</option>
+          <option>Missed deadlines I cannot explain</option>
+          <option>Reports I do not fully trust</option>
+          <option>Unclear accountability and governance</option>
+          <option>A vendor or investment decision I cannot make confidently</option>
+          <option>Rapid growth that has outpaced our structure</option>
+          <option>Something else</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="detail">Tell us more</label>
+        <textarea class="form-textarea" id="detail" placeholder="What is happening and what do you need clarity on? A few sentences is enough."></textarea>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="size">Organization Size</label>
+        <select class="form-select" id="size">
+          <option value="" disabled selected>Select a range</option>
+          <option>50–200 employees</option>
+          <option>200–500 employees</option>
+          <option>500–1,000 employees</option>
+          <option>1,000+ employees</option>
+        </select>
+      </div>
+      <button type="submit" class="form-submit">Send — Let's Talk</button>
+    </form>
+
+    <div id="form-success" class="form-success">
+      <div class="form-success-title">Thank you.</div>
+      <div class="form-success-body">We have received your message and will be in touch within one business day to schedule a conversation.</div>
+    </div>
+  </div>
+
+</div>
+
+<footer class="footer">
+  <div>
+    <div class="footer-logo">Criterion Partners</div>
+    <div class="footer-tagline">Senior expertise. One firm. Real answers.</div>
+  </div>
+  <div>
+    <div class="footer-col-title">Navigate</div>
+    <ul class="footer-links">
+      <li><a href="cp-home.html">Home</a></li>
+      <li><a href="cp-services.html">What We Do</a></li>
+      <li><a href="cp-about.html">Who We Are</a></li>
+      <li><a href="cp-work.html">Our Work</a></li>
+      <li><a href="cp-contact.html">Work With Us</a></li>
+    </ul>
+  </div>
+  <div>
+    <div class="footer-col-title">Contact</div>
+    <ul class="footer-links">
+      <li><a href="mailto:hello@criterion-partners.com">hello@criterion-partners.com</a></li>
+      <li><a href="https://criterion-partners.com">criterion-partners.com</a></li>
+      <li><a href="#" target="_blank">LinkedIn</a></li>
+    </ul>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2025 Criterion Partners. All rights reserved.</span>
+    <span class="footer-copy">Ohio, United States</span>
+  </div>
+</footer>
+
+<script>
+  window.addEventListener('scroll', () => {
+    document.querySelector('nav').style.boxShadow =
+      window.scrollY > 10 ? '0 2px 24px rgba(26,35,73,0.09)' : 'none';
+  });
+  const cur = location.pathname.split('/').pop() || 'cp-home.html';
+  document.querySelectorAll('nav a[data-p]').forEach(a => {
+    if (a.dataset.p === cur) a.classList.add('active');
+  });
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('on'), i * 70);
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  function handleSubmit(e) {
+    e.preventDefault();
+    const form = document.getElementById('contact-form');
+    const success = document.getElementById('form-success');
+    // Basic validation
+    const required = form.querySelectorAll('[required]');
+    let valid = true;
+    required.forEach(field => {
+      if (!field.value.trim()) {
+        field.style.borderBottomColor = 'var(--cp-alert, #E05050)';
+        valid = false;
+      } else {
+        field.style.borderBottomColor = '';
+      }
+    });
+    if (!valid) return;
+    form.style.display = 'none';
+    success.style.display = 'block';
+  }
+</script>
+</body>
+</html>
